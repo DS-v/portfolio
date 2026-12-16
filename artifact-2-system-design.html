@@ -250,7 +250,7 @@
 <div class="wrap">
   <div class="howto">
     <div class="label">How to read this</div>
-    <p><b>Quick skim (5 min):</b> Executive summary, the L3 map, and the decision-layer headings.</p>
+    <p><b>Quick skim (5 min):</b> The L3 map and the decision-layer headings.</p>
     <p><b>Deeper read (10–15 min):</b> Read the decision layers themselves and the human-in-the-loop boundaries.</p>
     <p>It isn't meant to be read linearly — it's built to be scanned and jumped into.</p>
   </div>
@@ -435,7 +435,7 @@
           <rect x="184" y="504" width="722" height="64" rx="5" fill="#ece8f2" stroke="#5a4a8a"/>
           <rect x="184" y="504" width="5" height="64" fill="#5a4a8a"/>
           <text x="204" y="528" class="ln" fill="#5a4a8a">Layer 5 — Commitment Boundary</text>
-          <text x="204" y="548" class="lt">Buyer checkout &amp; PO placement create <tspan font-weight="700" fill="#1c2433">Order Intent</tspan> — the last reversible state.</text>
+          <text x="204" y="548" class="lt">Checkout creates <tspan font-weight="700" fill="#1c2433">Order Intent</tspan>, the last reversible state before the PO.</text>
           <rect x="744" y="536" width="146" height="20" rx="3" fill="#5a4a8a"/>
           <text x="817" y="550" text-anchor="middle" class="ob">→ Order Intent</text>
         </g>
@@ -537,7 +537,7 @@
   <div class="duo">
     <div class="exp">
       <div class="label">Communication Fabric</div>
-      <p>Centralizes and archives commercial context on-platform — without pulling WhatsApp or email channels into the system. Automated nudges and email alerts handle predictable state transitions; manual intervention stays open for nuance.</p>
+      <p>Centralizes and archives commercial context on-platform. Automated nudges and email alerts handle predictable state transitions; manual intervention stays open for nuance.</p>
     </div>
     <div class="rea">
       <div class="label">The boundary that matters</div>
@@ -552,7 +552,7 @@
     </div>
     <div class="rea">
       <div class="label">The design philosophy</div>
-      <p><b>Risk is a perpetual variable</b> — actively managed from intent through final settlement, not a check you run once. Outputs: a live risk-flag stream, fulfilment timelines, delay forecasts, escalation routing.</p>
+      <p><b>Risk is a perpetual variable</b> — actively managed from intent through final settlement, not a check you run once. Outputs: a live risk-flag stream, fulfilment timelines, delay forecasts, escalation routing. <b>Live today:</b> seller risk-rating and order delay-prediction on a 120+ risk taxonomy.</p>
     </div>
   </div>
 </section>
@@ -575,7 +575,7 @@
   <div class="layer-card">
     <div class="lc-top"><span class="lc-n">Layer 2</span><h4>Supplier Discovery &amp; Liquidity</h4></div>
     <div class="q">Who can credibly supply this, given the actual constraints?</div>
-    <div class="body">Retrieval and rules match canonical RFQs against known supplier capabilities. The goal isn't perfect ranking — it's avoiding obvious mismatches and surfacing credible options. When coverage or confidence is weak, fallback sourcing triggers. <strong>Discovery can be automated; validation cannot</strong> — Ops verifies legitimacy before a supplier is pulled in. Liquidity here is engineered, not assumed.</div>
+    <div class="body">Retrieval and rules match canonical RFQs against known supplier capabilities. The goal isn't perfect ranking — it's avoiding obvious mismatches and surfacing credible options. When coverage or confidence is weak, fallback sourcing triggers. Onboarding is self-serve, with <strong>automated KYB checks and catalog ingestion</strong> replacing manual document verification. Liquidity here is engineered, not assumed.</div>
     <span class="out">Output → Supplier–item match set</span>
   </div>
 
@@ -602,7 +602,7 @@
   <div class="layer-card" style="border-left-color:var(--commit);">
     <div class="lc-top"><span class="lc-n" style="color:var(--commit);">Layer 5</span><h4>Commitment Boundary</h4></div>
     <div class="q">Are we ready to commit commercially?</div>
-    <div class="body">When buyers choose suppliers and terms, the system guides them through checkout and the formal placement of a Purchase Order, creating an <strong>Order Intent</strong>. This is the last reversible state in the entire system. Everything after it carries legal, financial, or reputational risk — which is exactly why it gets its own layer rather than being folded into the step before or after.</div>
+    <div class="body">When buyers choose suppliers and terms, checkout creates an <strong>Order Intent</strong>. This is the last reversible state in the entire system; placing the Purchase Order (PO) crosses the commitment boundary. Everything after it carries legal, financial, or reputational risk — which is exactly why it gets its own layer rather than being folded into the step before or after.</div>
     <span class="out" style="background:var(--commit);">Output → Order Intent</span>
   </div>
 
@@ -700,14 +700,13 @@
 
         <!-- human items -->
         <text x="464" y="100" class="hl">• interpreting ambiguous specs</text>
-        <text x="464" y="124" class="hl">• judging supplier legitimacy</text>
-        <text x="464" y="148" class="hl">• validating exception-heavy landed costs</text>
-        <text x="464" y="172" class="hl">• releasing final POs</text>
-        <text x="464" y="196" class="hl">• high-risk commercial decisions</text>
-        <text x="464" y="220" class="hl">• execution-plan &amp; seller-PO release</text>
-        <text x="464" y="244" class="hl">• QC exception approval</text>
-        <text x="464" y="268" class="hl">• dispatch authorization</text>
-        <text x="464" y="292" class="hl">• logistics exception &amp; risk-escalation review</text>
+        <text x="464" y="124" class="hl">• validating exception-heavy landed costs</text>
+        <text x="464" y="148" class="hl">• releasing final POs</text>
+        <text x="464" y="172" class="hl">• high-risk commercial decisions</text>
+        <text x="464" y="196" class="hl">• execution-plan &amp; seller-PO release</text>
+        <text x="464" y="220" class="hl">• QC exception approval</text>
+        <text x="464" y="244" class="hl">• dispatch authorization</text>
+        <text x="464" y="268" class="hl">• logistics exception &amp; risk-escalation review</text>
       </svg>
     </div>
     <figcaption><b>Fig 3.</b> The human-in-the-loop map. As irreversibility rises, control shifts from software to people. The dashed boundary is where <b>failure stops being recoverable</b> — and exactly where the design refuses to automate.</figcaption>

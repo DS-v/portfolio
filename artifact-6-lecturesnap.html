@@ -360,7 +360,7 @@ tbody td:nth-child(2){font-family:'JetBrains Mono',monospace;font-size:12px}
 
   <div class="honest">
     <div class="honest-label">Honest Status</div>
-    <p>Functionally complete. Run across many lectures including the six evaluated below. <strong>Not user-tested at scale</strong> — no traction claim. This artifact is about the build and its quality surface, not adoption.</p>
+    <p>Launched, with feedback from 20 users. Run across many lectures including the six evaluated below. <strong>Not yet tested at scale</strong> — no traction claim. This artifact is about the build and its quality surface, not adoption.</p>
   </div>
 </section>
 <hr class="rule">
@@ -373,7 +373,7 @@ tbody td:nth-child(2){font-family:'JetBrains Mono',monospace;font-size:12px}
   <h3>3.1 — Chrome extension instead of paste-a-URL</h3>
   <p>The obvious design is a text box: paste a YouTube link, get a PDF. It broke immediately. YouTube aggressively blocks datacenter IPs — a server calling <code style="font-family:'JetBrains Mono',monospace;font-size:13px;background:var(--paper-d);padding:1px 5px;border-radius:2px">yt-dlp</code> from Railway gets bot-challenged. Course platforms are auth-walled. Asking users to upload 200MB–2GB videos is bad UX and expensive storage.</p>
   <p>The fix wasn't a feature — it was an architectural pivot: do the download-adjacent work in the user's browser. The extension uses the user's residential IP and authenticated session, scrapes captions client-side, relays only what the server needs.</p>
-  <div class="callout"><p><strong>Bought:</strong> bot-challenge disappears, auth-walled platforms become reachable, no upload step. <strong>Cost:</strong> real extension complexity, three sign-in paths, a cookie-rotation problem still handled clumsily. Otter, Tactiq, and Notta converged on the same architecture — which I take as validation the constraint, not cleverness, drove the answer.</p></div>
+  <div class="callout"><p><strong>Bought:</strong> bot-challenge disappears, the extension can reach auth-walled pages (full support for college and e-learning portals is planned), no upload step. <strong>Cost:</strong> real extension complexity, three sign-in paths, a cookie-rotation problem still handled clumsily. Otter, Tactiq, and Notta converged on the same architecture — which I take as validation the constraint, not cleverness, drove the answer.</p></div>
 
   <h3>3.2 — Concept-organized synthesis instead of time-sliced</h3>
   <p>The first synthesis pipeline sliced the transcript by time and summarized each slice. Output read like a transcript of the lecturer — "then he said X, then he wrote Y" — which is narration, not study material.</p>
@@ -530,7 +530,7 @@ tbody td:nth-child(2){font-family:'JetBrains Mono',monospace;font-size:12px}
 
   <div class="honest">
     <div class="honest-label">Six Lectures</div>
-    <p>ML theory (CS229, two lectures), MIT probability, IC-engines (NPTEL), biochemistry (IIT-KGP). Three with handwritten notes as reference, three with lecture screenshots. May 2026.</p>
+    <p>Drawn from ML theory (CS229), MIT probability, IC-engines (NPTEL), and biochemistry (IIT-KGP). Three with handwritten notes as reference, three with lecture screenshots. May 2026.</p>
   </div>
 
   <h3>Results — N = 6</h3>

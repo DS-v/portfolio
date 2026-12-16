@@ -218,11 +218,11 @@
 <header class="pf-hero">
   <div class="pf-hero-in">
     <p class="pf-eyebrow">Artifact 03 · AI / ML Product</p>
-    <h1 class="pf-title">AI Matching: what everyone expects <em>vs. what actually works</em></h1>
+    <h1 class="pf-title">AI Matching: <em>Reality vs Expectation</em></h1>
     <p class="pf-standfirst">Designing supplier matching for high-risk B2B procurement — where a wrong match doesn't just hurt UX, it burns a supplier relationship you can't get back.</p>
     <ul class="pf-meta">
       <li><b>Domain</b> · Cross-border industrial procurement</li>
-      <li><b>Scale</b> · 1–3k suppliers, 10k+ product types</li>
+      <li><b>Scale</b> · 600 sellers, 10k+ product types</li>
       <li><b>Read</b> · ~12 min</li>
     </ul>
   </div>
@@ -510,7 +510,7 @@
       </div>
     </div>
 
-    <p>Shifting to <strong>precision-first</strong> — actively suppressing low-confidence matches — improved supplier response rates ~21–25% over baseline in early signals and cut ops cleanup. An economic decision, not a metric optimization. It also surfaces a subtlety specific to supplier-level routing: the system matches on <strong>plausibility of supply, not confirmed possession</strong>. A supplier can be a reasonable match and still regret the RFQ for lacking that exact variant — invisible to quote-conversion, lethal to long-term trust.</p>
+    <p>Shifting to <strong>precision-first</strong> — actively suppressing low-confidence matches — raised supplier response rates from 15% to 35% and cut ops cleanup. An economic decision, not a metric optimization. It also surfaces a subtlety specific to supplier-level routing: the system matches on <strong>plausibility of supply, not confirmed possession</strong>. A supplier can be a reasonable match and still regret the RFQ for lacking that exact variant — invisible to quote-conversion, lethal to long-term trust.</p>
 
     <p>The matching layer expresses this through <strong>confidence-floored buckets</strong>. Retrieved candidates are reduced to one best item per supplier, then sorted into tiers — and crucially, <em>buckets are capacity, not quota</em>. Empty slots are a feature. An RFQ with three genuine matches transmits to three suppliers, not ten padded ones.</p>
 
@@ -575,7 +575,6 @@
     <p>Some decisions stayed human not because the model was immature, but because the cost of error is <strong>irreversible</strong>. Humans bracket the system on <em>both</em> ends — interpreting ambiguous inputs before they enter the pipeline, and reviewing risky matches before they reach a supplier.</p>
     <ul class="clean">
       <li><b>Ambiguous RFQ specs, at the input</b> — when a buyer's line item is unclear, underspecified, or uses non-standard shorthand, ops interprets and disambiguates it <em>before</em> it enters the normalizer. A clean, intentional spec in beats a confident misread downstream — and it keeps the structuring step honest rather than guessing.</li>
-      <li><b>Supplier legitimacy</b> — a wrong call here isn't a bad match, it's a bad actor in the funnel.</li>
       <li><b>First-time &amp; high-risk RFQs</b> — no track record to lean on, maximum downside.</li>
       <li><b>Edge-case fabrication</b> — where the right answer needs a conversation, not a classification.</li>
       <li><b>Every low-confidence and alternate-brand match, at the output</b> — confirmed before a supplier is ever bothered.</li>
@@ -668,7 +667,7 @@
 
         <rect x="478" y="478" width="356" height="54" fill="#fff" stroke="#3f7a52" stroke-width="1.6"/>
         <text x="492" y="500" class="st" fill="#3f7a52">⑦b Everything else → human review</text>
-        <text x="492" y="518" class="sd" fill="#3f7a52">legitimacy · first-time · ambiguous · alternate-brand · external</text>
+        <text x="492" y="518" class="sd" fill="#3f7a52">first-time · ambiguous · alternate-brand · external</text>
       </svg>
       <figcaption><b>Fig 5.</b> The pipeline end to end. Two intake lanes converge at <b>shared normalization</b>, fan into recall-first retrieval, then narrow through LLM judgment and confidence floors. Humans bracket the system on both ends — <b>interpreting ambiguous RFQ specs at the input</b> and reviewing trust-sensitive matches at the output; only high-confidence brand-and-product matches auto-transmit.</figcaption>
     </figure>
@@ -749,7 +748,7 @@
       </div>
       <div class="rea">
         <div class="h"><span class="dot"></span>Guardrail</div>
-        <p><b style="color:var(--ink)">Supplier response &amp; non-regret rate</b> (up ~21–25% over baseline in early signals). A system can maximize conversion while burning goodwill — and you won't see the damage until ghosting rises months later.</p>
+        <p><b style="color:var(--ink)">Supplier response &amp; non-regret rate</b> (up from 15% to 35%). A system can maximize conversion while burning goodwill — and you won't see the damage until ghosting rises months later.</p>
       </div>
     </div>
 
